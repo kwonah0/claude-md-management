@@ -1,0 +1,12 @@
+{
+  "name": "claude-md-management",
+  "version": "1.0.0",
+  "description": "CLAUDE.md 파일 관리 및 개선 도구",
+  "author": {
+    "name": "ah0",
+    "url": "https://github.com/kwonah0"
+  },
+  "repository": "https://github.com/kwonah0/claude-md-management",
+  "license": "MIT",
+  "keywords": ["claude-md", "documentation", "project-setup", "management"]
+}
